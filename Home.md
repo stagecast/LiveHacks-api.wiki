@@ -75,8 +75,10 @@ In the moment portfilio choose the *html* moment
 
 On the following set up screen add you code in the html-field.
 
-The code that you insert has to be in a specific format following this boilerplate.
+The code that you insert has to be in a specific format following this [boilerplate](https://github.com/stagecast/api/blob/master/html-moments/boilerplate.html).
+A couple of examples can be found [here](https://github.com/stagecast/api/tree/master/html-moments).
 
+Insert your code here:
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/html2.png)
 
 
