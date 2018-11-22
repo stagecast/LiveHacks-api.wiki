@@ -6,11 +6,12 @@ Use the sidebar to the right to see all topics ---------------------------------
 
 # LiveHacks
 On this page you will find LiveHacks specific things!
+***
 
 ## Launch your own moment in the Stagecast app
-See the guide under *Stagecast platform guide* in the sidebar to the right on how to launch your own moment.
+See the guide under *[Stagecast platform guide](https://github.com/stagecast/api/wiki)* in the sidebar to the right on how to launch your own moment.
 
-You might want to check the format of the Html moment already if you plan to test it in the Stagecast application. See info and boilerplate here.
+You might want to check the format of the html-moment already if you plan to test it in the Stagecast application. See info and boilerplate [here](https://github.com/stagecast/api/wiki#Test-your-own-moment).
 
 ***
 ## Use of web socket
@@ -80,14 +81,3 @@ Look at the hardware station for more things.
 
 ## Twitch APIs
 
-
-
-
-
-## Create a mobile account
-Download the Stagecast app from App / google play store.
-Create a Stagecast account using an email adress (Obs - not facebook).
-
-Follow the moblie flow below to create an account. 
-
-![Sign up mobile](https://github.com/stagecast/api/blob/master/wiki/pictures/sign_up_mobile.png)
