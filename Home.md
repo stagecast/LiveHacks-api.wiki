@@ -2,7 +2,7 @@
 ![Stagecast picture](https://github.com/stagecast/api/blob/master/wiki/pictures/start_picture.png)
 
 ### Welcome! 
-Use the sidebar to the left to see all topics --------------------------------------------------------------------->
+Use the sidebar to the right to see all topics --------------------------------------------------------------------->
 ***
 
 # Using the Stagecast platform
