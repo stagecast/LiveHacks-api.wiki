@@ -1,7 +1,8 @@
 ![Livehacks picture](https://github.com/stagecast/api/blob/master/wiki/pictures/livehacks.png)
 
 ### Welcome! 
-Use the sidebar to the right to see all topics --------------------------------------------------------------------->
+Use the sidebar to the right to see all topics  -------------------------------------->
+
 ***
 
 # LiveHacks
@@ -90,6 +91,7 @@ The hardware provided is found at the hardware station. Below is a list with som
 
 Look at the hardware station for more things.
 
+***
 
 
 
