@@ -12,5 +12,6 @@
   - [Voice controlled devices](https://github.com/stagecast/api/wiki/Livehacks#Voice-controlled-devices)
   - [iBeacons](https://github.com/stagecast/api/wiki/Livehacks#iBeacons)
   - [Hardware list](https://github.com/stagecast/api/wiki/Livehacks#Hardware-list)
-  - [Discord APIs](https://github.com/stagecast/api/wiki/Livehacks#Discord-APIs)
   - [Twitch APIs](https://github.com/stagecast/api/wiki/Livehacks#Twitch-APIs)
+  - [Discord APIs](https://github.com/stagecast/api/wiki/Livehacks#Discord-APIs)
+
