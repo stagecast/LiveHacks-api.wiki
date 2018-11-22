@@ -36,11 +36,11 @@ Press "add event" and go through the event set up journey
 When you are done you should see your event appearing in a list like the picture below.
 
 ![eventlist](https://github.com/stagecast/api/blob/master/wiki/pictures/event_list2.png)
-
-#### Keep events non public
+<img src="https://github.com/stagecast/api/blob/master/wiki/pictures/event_list2.png" width="50">
+### Keep events non public
 OBS! When you are testing out your event keep the event *Non public*. When you are logged in with the same account on mobile app and on the web you can still see your non public event.
 
-#### Add collaborators to your event
+### Add collaborators to your event
 If you want to show/collaborate on the *non public* events you can add people. This is done by clicking the plus-symbol on the event.
 
 ## Add a moment
