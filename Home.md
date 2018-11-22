@@ -4,8 +4,10 @@
 ### Welcome! 
 Use the sidebar to the left to see all topics --------------------------------------------------------------------->
 ***
+
 # Using the Stagecast platform
 Follow this guide to understand how to use the platform and how to upload and launch your own Moment.
+
 
 ## Create a mobile account
 Download the Stagecast app from App / google play store.
@@ -16,7 +18,8 @@ Follow the moblie flow below to create an account.
 ![Sign up mobile](https://github.com/stagecast/api/blob/master/wiki/pictures/sign_up_mobile.png)
 
 When you are done creating you account you should se a page with a list of events.
-***
+
+
 ## Upgrade your mobile account to organiser account
 Go to [Stagecast.io](https://stagecast.se/signup/select)
 
@@ -28,6 +31,7 @@ See flow below
 
 When you are done, go ahead an create your first event
 
+
 ## Create an event
 Press "add event" and go through the event set up journey
 
@@ -36,12 +40,13 @@ Press "add event" and go through the event set up journey
 When you are done you should see your event appearing in a list like the picture below.
 
 ![eventlist](https://github.com/stagecast/api/blob/master/wiki/pictures/event_list2.png)
-<img src="https://github.com/stagecast/api/blob/master/wiki/pictures/event_list2.png" width="50">
+
 ### Keep events non public
 OBS! When you are testing out your event keep the event *Non public*. When you are logged in with the same account on mobile app and on the web you can still see your non public event.
 
 ### Add collaborators to your event
 If you want to show/collaborate on the *non public* events you can add people. This is done by clicking the plus-symbol on the event.
+
 
 ## Add a moment
 Click on the event in the event list.
@@ -58,11 +63,13 @@ Setup the colors you like and save the moment.
 The moment is now ready to be launched (it will show up in your event in the mobile app)
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/mom4.png)
 
+
 ## Launch a moment
 The easiest way to launch a moment is to press the *Launch now*-button.
 This will make the moment appear inside of the event in the mobile application. All users that has been inside of an event in the mobile app will be notified with a notification (if they allow that).
 
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/launch1.png)
+
 
 ## Test your own moment
 You can launch your own moment on the Stagecast platform if it is build with webtechnologies (html, javascript, css).
