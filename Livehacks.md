@@ -11,7 +11,8 @@ On this page you will find LiveHacks specific things!
 ## Launch your own moment in the Stagecast app
 See the guide under *[Stagecast platform guide](https://github.com/stagecast/api/wiki)* in the sidebar to the right on how to launch your own moment.
 
-You might want to check the format of the html-moment already if you plan to test it in the Stagecast application. See info and boilerplate [here](https://github.com/stagecast/api/wiki#Test-your-own-moment).
+You might want to check the format of the html-moment already if you plan to test it in the Stagecast application. A boilerplate is found [here](https://github.com/stagecast/api/tree/master/html-moments).
+
 
 ***
 ## Use of web socket
@@ -51,7 +52,7 @@ Go to -> *[html-moment-example](https://github.com/stagecast/api/tree/master/htm
 ## Voice controlled devices
 
 There are a couple of Alexa voice controlled devices available. Resources around Alexa can be found [here](https://github.com/stagecast/api/blob/master/voice-controlled-devices/README.md).
-
+***
 ## iBeacons
 There are a couple of iBeacons available during the hackathon. Instructions and an example iOS application to position the phone can be found in the *iBeacons* folder above.
 
@@ -63,7 +64,7 @@ Documentation for the bluetooth beacons can be found [here](https://developer.ko
 ### Example project
 There is an example iOS project that is positioning the phone related to the position of the beacons. See *example-iBeacons* for the iOS project [here](https://github.com/stagecast/api/tree/master/iBeacons).
 
-
+***
 ## Hardware list
 The hardware provided is found at the hardware station. Below is a list with some of the things you will find.
 
@@ -76,6 +77,7 @@ The hardware provided is found at the hardware station. Below is a list with som
 
 Look at the hardware station for more things.
 
+***
 ## Twitch APIs
 Twitch is the number 1 streaming platform for gaming. 
 
