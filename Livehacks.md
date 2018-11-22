@@ -64,7 +64,6 @@ Documentation for the bluetooth beacons can be found [here](https://developer.ko
 There is an example iOS project that is positioning the phone related to the position of the beacons. See *example-iBeacons* for the iOS project [here](https://github.com/stagecast/api/tree/master/iBeacons).
 
 
-
 ## Hardware list
 The hardware provided is found at the hardware station. Below is a list with some of the things you will find.
 
@@ -77,7 +76,18 @@ The hardware provided is found at the hardware station. Below is a list with som
 
 Look at the hardware station for more things.
 
-## Discord APIs
-
 ## Twitch APIs
+Twitch is the number 1 streaming platform for gaming. 
+
+If you don't know what twitch is, check it out [here](https://www.twitch.tv/).
+
+You find their APIs [here](https://dev.twitch.tv/).
+
+***
+## Discord APIs
+You might want to use the Discord APIs to build something nice!
+
+Check out their APIs [here](https://discordapp.com/developers/docs/intro)
+
+
 
