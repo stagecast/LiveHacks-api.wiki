@@ -1,5 +1,5 @@
 - [Stagecast platform guide](https://github.com/stagecast/api/wiki)
-  - [Create mobile account](https://github.com/stagecast/api/wiki#Create)
+  - [Create mobile account](https://github.com/stagecast/api/wiki#Create a mobile account)
   - [Convert your mobile account](https://github.com/stagecast/web-frontend/wiki#environments)
 - [Console Commands](https://github.com/stagecast/web-frontend/wiki/Console-Commands)
   - [Getting Started](https://github.com/stagecast/web-frontend/wiki/Console-Commands#getting-started)
