@@ -1,6 +1,6 @@
 - [Stagecast platform guide](https://github.com/stagecast/api/wiki)
   - [Create mobile account](https://github.com/stagecast/api/wiki#Create-a-mobile-account)
-  - [Convert to organiser account](https://github.com/stagecast/web-frontend/wiki#Upgrade-your-mobile-account-to-organiser-account)
+  - [Convert to organiser account](https://github.com/stagecast/api/wiki#Upgrade-your-mobile-account-to-organiser-account)
   - [Create event](https://github.com/stagecast/api/wiki#Create-an-event)
   - [Add moments](https://github.com/stagecast/api/wiki#Add-a-moment)
   - [Launch moments](https://github.com/stagecast/api/wiki#Launch-a-moment)
