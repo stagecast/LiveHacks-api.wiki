@@ -28,11 +28,11 @@ You might want to use the Discord APIs to build something nice!
 Check out their APIs [here](https://discordapp.com/developers/docs/intro)
 
 ***
-## Use of web socket
+## Use of websocket
 
-There is a Stagecast web socket connection that can be used during the hack. 
+There is a Stagecast websocket connection that can be used during the hack. 
 
-### Stagecast web socket API
+### Stagecast websocket API
 Follow the instructions below for an example. 
 
 #### Sending messages to a channel
