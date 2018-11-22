@@ -13,6 +13,19 @@ See the guide under *[Stagecast platform guide](https://github.com/stagecast/api
 
 You might want to check the format of the html-moment already if you plan to test it in the Stagecast application. A boilerplate is found [here](https://github.com/stagecast/api/tree/master/html-moments).
 
+***
+## Twitch APIs
+Twitch is the number 1 streaming platform for gaming. 
+
+If you don't know what twitch is, check it out [here](https://www.twitch.tv/).
+
+You find their APIs [here](https://dev.twitch.tv/).
+
+***
+## Discord APIs
+You might want to use the Discord APIs to build something nice!
+
+Check out their APIs [here](https://discordapp.com/developers/docs/intro)
 
 ***
 ## Use of web socket
@@ -77,19 +90,7 @@ The hardware provided is found at the hardware station. Below is a list with som
 
 Look at the hardware station for more things.
 
-***
-## Twitch APIs
-Twitch is the number 1 streaming platform for gaming. 
 
-If you don't know what twitch is, check it out [here](https://www.twitch.tv/).
-
-You find their APIs [here](https://dev.twitch.tv/).
-
-***
-## Discord APIs
-You might want to use the Discord APIs to build something nice!
-
-Check out their APIs [here](https://discordapp.com/developers/docs/intro)
 
 
 
