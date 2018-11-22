@@ -64,7 +64,7 @@ This will make the moment appear inside of the event in the mobile application. 
 
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/launch1.png)
 
-## Launch your own moment
+## Test your own moment
 You can launch your own moment on the Stagecast platform if it is build with webtechnologies (html, javascript, css).
 It will render in the mobile apps as a webview and display what you created inside of it.
 
@@ -81,5 +81,5 @@ A couple of examples can be found [here](https://github.com/stagecast/api/tree/m
 Insert your code here:
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/html2.png)
 
-
+When set up, go ahead an launch it to see it in the mobile app!
 
