@@ -4,7 +4,6 @@
   - [Launch moments](https://github.com/stagecast/api/wiki#Launch-a-moment)
   - [Test your own Moment](https://github.com/stagecast/api/wiki#Test-your-own-moment)
 - [LiveHacks](https://github.com/stagecast/api/wiki/Livehacks)
-  - [Test your moment in Stagecast App](https://github.com/stagecast/api/wiki/Livehacks#Launch-your-own-moment-in-the-Stagecast-app)
   - [Twitch APIs](https://github.com/stagecast/api/wiki/Livehacks#Twitch-APIs)
   - [Discord APIs](https://github.com/stagecast/api/wiki/Livehacks#Discord-APIs)
   - [Use a websocket](https://github.com/stagecast/api/wiki/Livehacks#Use-of-web-socket)
