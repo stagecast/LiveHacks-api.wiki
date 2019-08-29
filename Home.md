@@ -6,34 +6,11 @@ Use the sidebar to the right to see all topics ---------------------------------
 ***
 
 # Using the Stagecast platform
-Follow this guide to understand how to use the platform and how to upload and launch your own Moment.
-
-
-## Create a mobile account
-Download the Stagecast app from App / google play store.
-Create a Stagecast account using an email adress (Obs - not facebook).
-
-Follow the moblie flow below to create an account. 
-
-![Sign up mobile](https://github.com/stagecast/api/blob/master/wiki/pictures/sign_up_mobile.png)
-
-When you are done creating you account you should se a page with a list of events.
-
-
-## Upgrade your mobile account to organiser account
-Go to [Stagecast.io](https://stagecast.se/signup/select)
-
-- Choose "Convert mobile account"
-- Go thorught the conversion process
-
-See flow below
-![convert account](https://github.com/stagecast/api/blob/master/wiki/pictures/convert_account.png)
-
-When you are done, go ahead an create your first event
+Follow this guide to understand how to use the platform and how to test and launch your own Moment.
 
 
 ## Create an event
-Press "add event" and go through the event set up journey
+Press "add event" and set up a new event.
 
 ![eventlist](https://github.com/stagecast/api/blob/master/wiki/pictures/event_list.png)
 
@@ -41,13 +18,8 @@ When you are done you should see your event appearing in a list like the picture
 
 ![eventlist](https://github.com/stagecast/api/blob/master/wiki/pictures/event_list2.png)
 
-### Keep events non public
-OBS! When you are testing out your event keep the event **Non public**. When you are logged in with the same account on mobile app and on the web you can still see your **non public** event.
-
-<img src="https://github.com/stagecast/api/blob/master/wiki/pictures/nonpublic.png" width="200">
-
 ### Add collaborators to your event
-If you want to show/collaborate on the **non public** events you can add people. This is done by clicking the plus-symbol on the event.
+If you want to collaborate with your friends you can invite them to edit the event. This is done by clicking the plus-symbol on the event.
 
 ![crew](https://github.com/stagecast/api/blob/master/wiki/pictures/add_crew.png)
 
@@ -76,7 +48,7 @@ This will make the moment appear inside of the event in the mobile application. 
 
 
 ## Test your own moment
-You can launch your own moment on the Stagecast platform if it is build with webtechnologies (html, javascript, css).
+You can launch your own moment on the Stagecast platform if it is build with web technologies (html, javascript, css).
 It will render in the mobile apps as a webview and display what you created inside of it.
 
 See previous steps on how to set up an account, event and moment.
@@ -84,7 +56,7 @@ See previous steps on how to set up an account, event and moment.
 In the moment portfilio choose the *html* moment
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/html1.png)
 
-On the following set up screen add you code in the html-field.
+On the following set up screen add your code in the html-field.
 
 The code that you insert has to be in a specific format following this [boilerplate](https://github.com/stagecast/api/blob/master/html-moments/boilerplate.html).
 A couple of examples can be found [here](https://github.com/stagecast/api/tree/master/html-moments).
@@ -92,7 +64,7 @@ A couple of examples can be found [here](https://github.com/stagecast/api/tree/m
 Insert your code here:
 ![moment](https://github.com/stagecast/api/blob/master/wiki/pictures/html2.png)
 
-When set up, go ahead an launch it to see it in the mobile app!
+When set up, go ahead and launch it to see it in the mobile app!
 
 ***
 *Send us a message if you miss something to hello@stagecast.se*
