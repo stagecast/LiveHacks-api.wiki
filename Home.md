@@ -8,7 +8,7 @@ Use the sidebar to the right to see all topics ---------------------------------
 # Using the Stagecast platform
 Follow this guide to understand how to use the platform and how to test and launch your own Moment.
 
-See how to launch your first Moment [here](https://drive.google.com/file/d/1oCo_ezmw7FWeuh2rlgdItQCSagjFSGk2/view)
+**See how to launch your first Moment [here](https://drive.google.com/file/d/1oCo_ezmw7FWeuh2rlgdItQCSagjFSGk2/view).**
 
 ## Add collaborators to your event
 If you want to collaborate with your friends you can invite them to edit the event. This is done by clicking the plus-symbol on the event.
