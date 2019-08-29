@@ -9,12 +9,6 @@ Use the sidebar to the right to see all topics  --------------------------------
 On this page you will find LiveHacks specific things!
 ***
 
-## Launch your own moment in the Stagecast app
-See the guide under *[Stagecast platform guide](https://github.com/stagecast/api/wiki)* in the sidebar to the right on how to launch your own moment.
-
-You might want to check the format of the html-moment already if you plan to test it in the Stagecast application. A boilerplate is found [here](https://github.com/stagecast/api/tree/master/html-moments).
-
-***
 ## Twitch APIs
 Twitch is the number 1 streaming platform for gaming. 
 
